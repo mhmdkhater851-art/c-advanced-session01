@@ -16,5 +16,12 @@ namespace c_advanced_session01
             Value = value;
         }
 
+        public static void Swap<T> (ref T a , ref T b)
+        {
+            T temp = a;
+            a = b;
+            b = temp;
+        }
+
     }
 }
